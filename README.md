@@ -1,2 +1,2 @@
-# Llais-Y-Bro
-A student- run local news publication covering Carmarthenshire's local news
+# In-Our_World
+A youth- run news publication covering a new generation of global thinking
